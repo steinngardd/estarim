@@ -1,0 +1,1161 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Es Tarım | 12 Yıllık Tecrübe · Mersin Toptan Mevsim Sebze & Meyve</title>
+    <meta name="description" content="12 yıllık saha tecrübesiyle Mersin şehir içi toptan mevsim sebze ve meyve tedariki. HKS künyeli ürünler, faturalı süreç, günlük liste ve hızlı WhatsApp sipariş.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --forest-dark: #092413;
+            --forest: #124322;
+            --forest-mid: #1c6132;
+            --amber: #e39a1b;
+            --amber-bright: #f5b027;
+            --cream: #f6f8f4;
+            --white: #ffffff;
+            --ink: #111c14;
+            --muted: #526357;
+            --border: #dde5df;
+            --whatsapp: #1eb858;
+            --whatsapp-hover: #169846;
+            --shadow-sm: 0 6px 20px rgba(9, 36, 19, 0.06);
+            --shadow-md: 0 16px 38px rgba(9, 36, 19, 0.12);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: var(--ink);
+            background-color: var(--white);
+            line-height: 1.65;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, .brand-wordmark {
+            font-family: 'Montserrat', sans-serif;
+            letter-spacing: -0.02em;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        /* Üst Bilgi Bandı */
+        .top-strip {
+            background-color: var(--forest-dark);
+            color: rgba(255, 255, 255, 0.92);
+            font-size: 0.82rem;
+            font-weight: 500;
+            padding: 9px 20px;
+            text-align: center;
+            border-bottom: 1px solid rgba(227, 154, 27, 0.25);
+        }
+
+        .top-strip strong {
+            color: var(--amber-bright);
+            font-weight: 700;
+        }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 200;
+            background: rgba(255, 255, 255, 0.96);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border);
+            box-shadow: 0 4px 18px rgba(9, 36, 19, 0.05);
+        }
+
+        .nav-wrap {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 12px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+        }
+
+        .brand-box {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: var(--forest-dark);
+        }
+
+        .brand-logo-img {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--amber);
+            background: var(--forest-dark);
+        }
+
+        .brand-text-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .brand-wordmark {
+            font-size: 1.25rem;
+            font-weight: 800;
+            color: var(--forest-dark);
+            line-height: 1.05;
+        }
+
+        .brand-wordmark span {
+            color: var(--amber);
+        }
+
+        .brand-sub {
+            font-size: 0.72rem;
+            font-weight: 600;
+            color: var(--muted);
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            margin-top: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--ink);
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--forest-mid);
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .ig-icon-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            background: var(--cream);
+            border: 1px solid var(--border);
+            color: var(--forest-dark);
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+
+        .ig-icon-btn:hover {
+            border-color: var(--forest);
+            background: #e9f0eb;
+            transform: translateY(-1px);
+        }
+
+        .ig-icon-btn svg {
+            width: 20px;
+            height: 20px;
+            fill: currentColor;
+        }
+
+        .btn-wa-sm {
+            text-decoration: none;
+            background: var(--whatsapp);
+            color: var(--white);
+            padding: 10px 16px;
+            border-radius: 9px;
+            font-weight: 700;
+            font-size: 0.88rem;
+            transition: background 0.2s, transform 0.2s;
+            white-space: nowrap;
+        }
+
+        .btn-wa-sm:hover {
+            background: var(--whatsapp-hover);
+            transform: translateY(-1px);
+        }
+
+        /* Hero */
+        .hero {
+            position: relative;
+            background:
+                linear-gradient(105deg, rgba(9, 36, 19, 0.92) 0%, rgba(18, 67, 34, 0.84) 55%, rgba(9, 36, 19, 0.75) 100%),
+                url('https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1600&q=85') center/cover no-repeat;
+            color: var(--white);
+            padding: 86px 20px 78px;
+        }
+
+        .hero-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.35fr 0.85fr;
+            gap: 36px;
+            align-items: center;
+        }
+
+        .hero-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(227, 154, 27, 0.16);
+            border: 1px solid rgba(245, 176, 39, 0.5);
+            color: var(--amber-bright);
+            padding: 7px 14px;
+            border-radius: 999px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            margin-bottom: 18px;
+        }
+
+        .hero h1 {
+            font-size: 2.65rem;
+            line-height: 1.15;
+            font-weight: 800;
+            margin-bottom: 18px;
+        }
+
+        .hero h1 em {
+            font-style: normal;
+            color: var(--amber-bright);
+        }
+
+        .hero p {
+            font-size: 1.08rem;
+            color: rgba(255, 255, 255, 0.88);
+            max-width: 620px;
+            margin-bottom: 28px;
+        }
+
+        .hero-cta-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-bottom: 28px;
+        }
+
+        .btn-hero-primary {
+            background: var(--whatsapp);
+            color: var(--white);
+            text-decoration: none;
+            padding: 15px 26px;
+            border-radius: 11px;
+            font-weight: 700;
+            font-size: 1rem;
+            box-shadow: 0 10px 24px rgba(30, 184, 88, 0.35);
+            transition: all 0.2s;
+        }
+
+        .btn-hero-primary:hover {
+            background: var(--whatsapp-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-hero-outline {
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--white);
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            text-decoration: none;
+            padding: 15px 24px;
+            border-radius: 11px;
+            font-weight: 700;
+            font-size: 1rem;
+            transition: all 0.2s;
+        }
+
+        .btn-hero-outline:hover {
+            background: rgba(255, 255, 255, 0.18);
+        }
+
+        .hero-trust-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+            font-size: 0.88rem;
+            color: rgba(255, 255, 255, 0.9);
+            padding-top: 16px;
+            border-top: 1px solid rgba(255, 255, 255, 0.16);
+        }
+
+        .hero-card {
+            background: rgba(255, 255, 255, 0.98);
+            color: var(--ink);
+            border-radius: 18px;
+            padding: 26px;
+            box-shadow: var(--shadow-md);
+            border-top: 5px solid var(--amber);
+        }
+
+        .hero-card-tag {
+            font-size: 0.78rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--forest-mid);
+            letter-spacing: 0.05em;
+            margin-bottom: 6px;
+        }
+
+        .hero-card h2 {
+            font-size: 1.35rem;
+            color: var(--forest-dark);
+            margin-bottom: 12px;
+        }
+
+        .hero-card p {
+            color: var(--muted);
+            font-size: 0.92rem;
+            margin-bottom: 18px;
+            max-width: none;
+        }
+
+        .hero-highlights {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+        .hero-highlights li {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--ink);
+            padding: 7px 0;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .hero-highlights li:last-child {
+            border-bottom: none;
+        }
+
+        .btn-card-order {
+            display: block;
+            width: 100%;
+            text-align: center;
+            background: var(--forest);
+            color: var(--white);
+            text-decoration: none;
+            padding: 13px 18px;
+            border-radius: 10px;
+            font-weight: 700;
+            font-size: 0.95rem;
+            transition: background 0.2s;
+        }
+
+        .btn-card-order:hover {
+            background: var(--forest-dark);
+        }
+
+        /* Metrik Şeridi */
+        .stats-bar {
+            background: var(--cream);
+            border-bottom: 1px solid var(--border);
+            padding: 28px 20px;
+        }
+
+        .stats-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .stat-item {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 18px 20px;
+            text-align: center;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .stat-num {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.65rem;
+            font-weight: 800;
+            color: var(--forest);
+            line-height: 1.1;
+        }
+
+        .stat-num span {
+            color: var(--amber);
+        }
+
+        .stat-label {
+            font-size: 0.86rem;
+            color: var(--muted);
+            font-weight: 600;
+            margin-top: 6px;
+        }
+
+        /* Bölüm Ortak */
+        section.pad-sec {
+            padding: 76px 20px;
+        }
+
+        section.soft-bg {
+            background-color: var(--cream);
+        }
+
+        .wrap {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .sec-head {
+            text-align: center;
+            max-width: 680px;
+            margin: 0 auto 48px;
+        }
+
+        .sec-kicker {
+            display: inline-block;
+            font-size: 0.78rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--forest-mid);
+            background: rgba(28, 97, 50, 0.1);
+            padding: 5px 12px;
+            border-radius: 6px;
+            margin-bottom: 10px;
+        }
+
+        .sec-head h2 {
+            font-size: 2.05rem;
+            color: var(--forest-dark);
+            margin-bottom: 12px;
+        }
+
+        .sec-head p {
+            color: var(--muted);
+            font-size: 1rem;
+        }
+
+        /* 4 Kademeli Operasyon Akışı */
+        .pipeline-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .stage-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 24px 20px;
+            position: relative;
+            box-shadow: var(--shadow-sm);
+            transition: transform 0.2s, border-color 0.2s;
+        }
+
+        .stage-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--amber);
+        }
+
+        .stage-badge {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            background: var(--forest);
+            color: var(--white);
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 0.95rem;
+            margin-bottom: 14px;
+        }
+
+        .stage-card h3 {
+            font-size: 1.08rem;
+            color: var(--forest-dark);
+            margin-bottom: 8px;
+        }
+
+        .stage-card p {
+            font-size: 0.9rem;
+            color: var(--muted);
+        }
+
+        /* Mevsim Sebze & Meyve Kategorileri */
+        .cat-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .cat-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .cat-img {
+            width: 100%;
+            height: 205px;
+            object-fit: cover;
+        }
+
+        .cat-body {
+            padding: 22px;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+            justify-content: space-between;
+        }
+
+        .cat-body h3 {
+            font-size: 1.2rem;
+            color: var(--forest-dark);
+            margin-bottom: 8px;
+        }
+
+        .cat-desc {
+            font-size: 0.88rem;
+            color: var(--muted);
+            margin-bottom: 14px;
+        }
+
+        .cat-list {
+            list-style: none;
+            margin-bottom: 20px;
+            font-size: 0.92rem;
+        }
+
+        .cat-list li {
+            padding: 6px 0;
+            border-bottom: 1px dashed var(--border);
+            color: var(--ink);
+            font-weight: 500;
+        }
+
+        .cat-list li:last-child {
+            border-bottom: none;
+        }
+
+        .btn-order-cat {
+            display: block;
+            text-align: center;
+            text-decoration: none;
+            background: var(--whatsapp);
+            color: var(--white);
+            padding: 12px 16px;
+            border-radius: 10px;
+            font-weight: 700;
+            font-size: 0.92rem;
+            transition: background 0.2s;
+        }
+
+        .btn-order-cat:hover {
+            background: var(--whatsapp-hover);
+        }
+
+        /* Sevkiyat & Saha Görselleri */
+        .logistics-layout {
+            display: grid;
+            grid-template-columns: 1.15fr 1fr;
+            gap: 36px;
+            align-items: center;
+        }
+
+        .logistics-photos {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+
+        .photo-tile {
+            border-radius: 14px;
+            overflow: hidden;
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow-sm);
+            background: var(--white);
+        }
+
+        .photo-tile img {
+            width: 100%;
+            height: 205px;
+            object-fit: cover;
+        }
+
+        .photo-caption {
+            padding: 11px 14px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            color: var(--forest-dark);
+        }
+
+        .logistics-copy h2 {
+            font-size: 1.95rem;
+            color: var(--forest-dark);
+            margin-bottom: 14px;
+        }
+
+        .logistics-copy p {
+            color: var(--muted);
+            margin-bottom: 18px;
+        }
+
+        .trust-points {
+            list-style: none;
+            margin-bottom: 24px;
+        }
+
+        .trust-points li {
+            padding: 6px 0;
+            font-size: 0.94rem;
+            font-weight: 600;
+            color: var(--ink);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .inline-ig-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 28px;
+            height: 28px;
+            border-radius: 7px;
+            background: var(--cream);
+            border: 1px solid var(--border);
+            color: var(--forest-dark);
+            text-decoration: none;
+        }
+
+        .inline-ig-link svg {
+            width: 15px;
+            height: 15px;
+            fill: currentColor;
+        }
+
+        /* SSS */
+        .faq-wrap {
+            max-width: 820px;
+            margin: 0 auto;
+        }
+
+        .faq-box {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 20px 22px;
+            margin-bottom: 14px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .faq-box h3 {
+            font-size: 1.04rem;
+            color: var(--forest-dark);
+            margin-bottom: 8px;
+        }
+
+        .faq-box p {
+            font-size: 0.93rem;
+            color: var(--muted);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--forest-dark);
+            color: rgba(255, 255, 255, 0.82);
+            padding: 56px 20px 96px;
+        }
+
+        .footer-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.4fr 1fr 1fr;
+            gap: 36px;
+        }
+
+        .footer-brand-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 14px;
+        }
+
+        .footer-brand-row img {
+            width: 52px;
+            height: 52px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--amber);
+        }
+
+        .footer-brand-name {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.25rem;
+            font-weight: 800;
+            color: var(--white);
+        }
+
+        footer h4 {
+            color: var(--amber-bright);
+            font-size: 1rem;
+            margin-bottom: 14px;
+        }
+
+        footer p, footer a {
+            color: rgba(255, 255, 255, 0.82);
+            text-decoration: none;
+            font-size: 0.9rem;
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        footer a:hover {
+            color: var(--amber-bright);
+        }
+
+        .footer-social-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .footer-ig-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: var(--white);
+            transition: all 0.2s;
+        }
+
+        .footer-ig-btn:hover {
+            background: var(--amber);
+            color: var(--forest-dark);
+            border-color: var(--amber);
+        }
+
+        .footer-ig-btn svg {
+            width: 19px;
+            height: 19px;
+            fill: currentColor;
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 34px auto 0;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.14);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            font-size: 0.8rem;
+            color: rgba(255, 255, 255, 0.62);
+        }
+
+        /* Sabit WhatsApp Butonu */
+        .wa-float {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            z-index: 300;
+            background: var(--whatsapp);
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.95rem;
+            padding: 14px 22px;
+            border-radius: 999px;
+            box-shadow: 0 10px 26px rgba(30, 184, 88, 0.42);
+            transition: transform 0.2s, background 0.2s;
+        }
+
+        .wa-float:hover {
+            background: var(--whatsapp-hover);
+            transform: translateY(-2px);
+        }
+
+        @media (max-width: 980px) {
+            .hero-inner, .logistics-layout {
+                grid-template-columns: 1fr;
+            }
+            .pipeline-grid, .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .cat-grid {
+                grid-template-columns: 1fr;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+
+        @media (max-width: 560px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .pipeline-grid, .stats-grid, .logistics-photos {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-strip">
+        <strong>12 Yıllık Tecrübe</strong> · Mersin Şehir İçi Teslimat · HKS Künyeli & Faturalı Tedarik
+    </div>
+
+    <header>
+        <div class="nav-wrap">
+            <a href="#" class="brand-box">
+                <img src="logo.jpg" alt="Es Tarım Logo" class="brand-logo-img" onerror="this.style.display='none'">
+                <div class="brand-text-group">
+                    <span class="brand-wordmark">ES <span>TARIM</span></span>
+                    <span class="brand-sub">Mersin Toptan Sebze & Meyve</span>
+                </div>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#surec">Sipariş Akışı</a></li>
+                <li><a href="#urunler">Mevsim Ürünleri</a></li>
+                <li><a href="#sevkiyat">Mersin Sevkiyat</a></li>
+                <li><a href="#sss">SSS</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="https://www.instagram.com/estarimm/" target="_blank" rel="noopener" class="ig-icon-btn" aria-label="Instagram">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                    </svg>
+                </a>
+                <a href="https://wa.me/905415096847?text=Merhaba%20Es%20Tar%C4%B1m%2C%20g%C3%BCnl%C3%BCk%20fiyat%20listesi%20ve%20sipari%C5%9F%20i%C3%A7in%20yaz%C4%B1yorum." target="_blank" rel="noopener" class="btn-wa-sm">
+                    Sipariş Ver
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-inner">
+            <div>
+                <div class="hero-pill">12 Yıllık Sahadaki Tecrübe · Mersin İçi Teslimat</div>
+                <h1>Mersin'de Toptan <em>Mevsim Sebze & Meyve</em> Tedarikinde Sağlam Çözüm</h1>
+                <p>12 yıldır hal ve saha dinamiklerinin içinde; taze, HKS künyeli ve faturalı ürünleri her bütçeye uygun kalibre seçenekleriyle Mersin şehir içinde zamanında kapınıza ulaştırıyoruz.</p>
+
+                <div class="hero-cta-row">
+                    <a href="https://wa.me/905415096847?text=Merhaba%20Es%20Tar%C4%B1m%2C%20bug%C3%BCnk%C3%BC%20mevsim%20%C3%BC%C3%BCr%C3%BCnleri%20listesini%20istiyorum%20ve%20sipari%C5%9F%20vermek%20istiyorum." target="_blank" rel="noopener" class="btn-hero-primary">
+                        WhatsApp'tan Günlük Liste İste
+                    </a>
+                    <a href="#urunler" class="btn-hero-outline">
+                        Mevsim Gruplarını İncele
+                    </a>
+                </div>
+
+                <div class="hero-trust-bar">
+                    <span>✓ 12 Yıllık Mesleki Tecrübe</span>
+                    <span>✓ HKS Künyeli Ürün Güvencesi</span>
+                    <span>✓ Faturalı & Düzenli Sevkiyat</span>
+                </div>
+            </div>
+
+            <aside class="hero-card">
+                <div class="hero-card-tag">Hızlı Tedarik Masası</div>
+                <h2>Günlük Hal Listesi & Anında Sipariş</h2>
+                <p>Mevsim sebze ve meyvelerde günlük arz ve kaliteye göre en uygun seçenekleri paylaşıyor, siparişinizi adım adım takip ederek teslim ediyoruz.</p>
+                <ul class="hero-highlights">
+                    <li><span>1.</span> Siparişiniz netleştirilir ve kayda alınır</li>
+                    <li><span>2.</span> Seçilmiş taze kasalar özenle hazırlanır</li>
+                    <li><span>3.</span> Mersin içi sevkiyat aracına yüklenir</li>
+                    <li><span>4.</span> Faturalı olarak kapınızda teslim edilir</li>
+                </ul>
+                <a href="https://wa.me/905415096847?text=Merhaba%20Es%20Tar%C4%B1m%2C%20do%C4%9Frudan%20sipari%C5%9F%20vermek%20istiyorum." target="_blank" rel="noopener" class="btn-card-order">
+                    WhatsApp'ta Sipariş Ver →
+                </a>
+            </aside>
+        </div>
+    </section>
+
+    <div class="stats-bar">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <div class="stat-num">12<span>+</span> Yıl</div>
+                <div class="stat-label">Kesintisiz Saha & Hal Tecrübesi</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-num">Mersin<span>.</span></div>
+                <div class="stat-label">Şehir İçi Planlı Sevkiyat Ağı</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-num">HKS</div>
+                <div class="stat-label">Künyeli & Kayıtlı Ürün Akışı</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-num">Fatura</div>
+                <div class="stat-label">Düzenli & Şeffaf Muhasebe Uyumu</div>
+            </div>
+        </div>
+    </div>
+
+    <section id="surec" class="pad-sec">
+        <div class="wrap">
+            <div class="sec-head">
+                <span class="sec-kicker">Operasyon Disiplini</span>
+                <h2>Siparişten Teslimata 4 Kademeli Süreç</h2>
+                <p>12 yıllık tecrübemizle her siparişi rastgele değil; kayıtlı, kontrollü ve zamanında ilerleyen net bir iş akışıyla yönetiyoruz.</p>
+            </div>
+
+            <div class="pipeline-grid">
+                <div class="stage-card">
+                    <div class="stage-badge">01</div>
+                    <h3>Siparişin Alınması</h3>
+                    <p>Günlük listeniz ve ihtiyacınız olan ürün grupları WhatsApp veya telefon hattımızdan netleştirilip sipariş kaydına alınır.</p>
+                </div>
+                <div class="stage-card">
+                    <div class="stage-badge">02</div>
+                    <h3>Ürünlerin Hazırlanması</h3>
+                    <p>Mevsiminde taze, HKS künyeli ürünler bütçenize ve kullanım amacınıza uygun kalibrede seçilip özenle ayrılır.</p>
+                </div>
+                <div class="stage-card">
+                    <div class="stage-badge">03</div>
+                    <h3>Araca Yüklenmesi</h3>
+                    <p>Hazırlanan kasalar ezilme ve sarsıntı riskine karşı düzenli biçimde Mersin içi sevkiyat aracına yüklenir.</p>
+                </div>
+                <div class="stage-card">
+                    <div class="stage-badge">04</div>
+                    <h3>Faturalandırılması</h3>
+                    <p>Teslimat süreci resmi faturasıyla birlikte tamamlanır; düzenli çalışan müşterilerimiz için kayıtlı ve net hesap takibi sağlanır.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="urunler" class="pad-sec soft-bg">
+        <div class="wrap">
+            <div class="sec-head">
+                <span class="sec-kicker">Mevsiminde Taze</span>
+                <h2>Mevsim Sebze ve Meyve Grupları</h2>
+                <p>Mevsimine göre en taze ve en verimli ürünleri bir araya getiriyoruz. İhtiyacınız olan gruba göre güncel listeyi isteyip doğrudan sipariş verebilirsiniz.</p>
+            </div>
+
+            <div class="cat-grid">
+                <article class="cat-card">
+                    <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=1000&q=85" alt="Mevsim sebzeleri" class="cat-img">
+                    <div class="cat-body">
+                        <div>
+                            <h3>Mevsim Sebzeleri</h3>
+                            <p class="cat-desc">Mevsiminde yetişen, tezgah ve mutfak temposuna dayanıklı taze sebze çeşitleri.</p>
+                            <ul class="cat-list">
+                                <li>Mevsim Domates & Salatalık Çeşitleri</li>
+                                <li>Sivri, Dolmalık & Kapya Biber</li>
+                                <li>Patlıcan, Kabak & Havuç</li>
+                                <li>Patates & Kuru Soğan Grupları</li>
+                            </ul>
+                        </div>
+                        <a href="https://wa.me/905415096847?text=Merhaba%20Es%20Tar%C4%B1m%2C%20Mevsim%20Sebzeleri%20g%C3%BCncel%20listesini%20istiyorum%20ve%20sipari%C5%9F%20vermek%20istiyorum." target="_blank" rel="noopener" class="btn-order-cat">
+                            Mevsim Sebzeleri · Sipariş Ver
+                        </a>
+                    </div>
+                </article>
+
+                <article class="cat-card">
+                    <img src="https://images.unsplash.com/photo-1582979512210-99b6a53386f9?auto=format&fit=crop&w=1000&q=85" alt="Mevsim meyveleri" class="cat-img">
+                    <div class="cat-body">
+                        <div>
+                            <h3>Mevsim Meyveleri</h3>
+                            <p class="cat-desc">Bölge ve sezon ürünlerinden seçilen, tazeliğini koruyan mevsim meyveleri.</p>
+                            <ul class="cat-list">
+                                <li>Mersin Narenciye: Limon, Portakal, Mandalina</li>
+                                <li>Sezon Meyveleri: Çilek, Muz, Üzüm, Elma</li>
+                                <li>Yaz & Kış Dönemi Meyve Seçkileri</li>
+                                <li>Bütçeye Uygun Kalibre Alternatifleri</li>
+                            </ul>
+                        </div>
+                        <a href="https://wa.me/905415096847?text=Merhaba%20Es%20Tar%C4%B1m%2C%20Mevsim%20Meyveleri%20g%C3%BCncel%20listesini%20istiyorum%20ve%20sipari%C5%9F%20vermek%20istiyorum." target="_blank" rel="noopener" class="btn-order-cat">
+                            Mevsim Meyveleri · Sipariş Ver
+                        </a>
+                    </div>
+                </article>
+
+                <article class="cat-card">
+                    <img src="https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&w=1000&q=85" alt="Yeşillik ve günlük taze seçki" class="cat-img">
+                    <div class="cat-body">
+                        <div>
+                            <h3>Yeşillik & Günlük Taze Seçki</h3>
+                            <p class="cat-desc">Her gün tazelenen yapraklı yeşillikler ve karışık günlük tedarik paketleri.</p>
+                            <ul class="cat-list">
+                                <li>Marul, Kıvırcık, Roka, Maydanoz, Nane</li>
+                                <li>Taze Soğan, Dereotu & Mevsim Otları</li>
+                                <li>Günlük Hal Fiyatına Göre Karışık Seçki</li>
+                                <li>Hızlı WhatsApp Liste Talebi</li>
+                            </ul>
+                        </div>
+                        <a href="https://wa.me/905415096847?text=Merhaba%20Es%20Tar%C4%B1m%2C%20Ye%C5%9Fillik%20ve%20G%C3%BCnl%C3%BCk%20Taze%20Se%C3%A7ki%20i%C3%A7in%20liste%20istiyorum%20ve%20sipari%C5%9F%20vermek%20istiyorum." target="_blank" rel="noopener" class="btn-order-cat">
+                            Yeşillik & Günlük Seçki · Sipariş Ver
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="sevkiyat" class="pad-sec">
+        <div class="wrap">
+            <div class="logistics-layout">
+                <div class="logistics-photos">
+                    <div class="photo-tile">
+                        <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=85" alt="Sevkiyat ve yükleme düzeni">
+                        <div class="photo-caption">Planlı Sevkiyat & Araç Yükleme</div>
+                    </div>
+                    <div class="photo-tile">
+                        <img src="https://images.unsplash.com/photo-1590779033100-9f60a05a013d?auto=format&fit=crop&w=900&q=85" alt="Taze sebze ve meyve kasaları">
+                        <div class="photo-caption">Mevsiminde Taze & HKS Künyeli</div>
+                    </div>
+                    <div class="photo-tile">
+                        <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=900&q=85" alt="Taze sebze seçimi">
+                        <div class="photo-caption">Kalibre ve Bütçe Uyumu</div>
+                    </div>
+                    <div class="photo-tile">
+                        <img src="https://images.unsplash.com/photo-1582979512210-99b6a53386f9?auto=format&fit=crop&w=900&q=85" alt="Narenciye ve taze meyve">
+                        <div class="photo-caption">Faturalı & Düzenli Teslimat</div>
+                    </div>
+                </div>
+
+                <div class="logistics-copy">
+                    <span class="sec-kicker">Mersin Şehir İçi Teslimat</span>
+                    <h2>Sadece Mersin Şehir İçinde Hızlı ve Düzenli Sevkiyat</h2>
+                    <p>Dağınık ve belirsiz işler yerine odağımızı net tuttuk: <strong>12 yıllık tecrübemizle</strong> Mersin şehir içinde düzenli sevkiyat yapıyor, ürünleri HKS künye düzeni ve faturasıyla teslim ediyoruz.</p>
+
+                    <ul class="trust-points">
+                        <li>✓ Fiyatlar günlük piyasa ve mevsime göre şeffaf paylaşılır.</li>
+                        <li>✓ Sipariş alındıktan sonra hazırlanır, araca yüklenir ve faturalanır.</li>
+                        <li>
+                            ✓ Güncel paylaşımlar için Instagram hesabımız:
+                            <a href="https://www.instagram.com/estarimm/" target="_blank" rel="noopener" class="inline-ig-link" aria-label="Instagram">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                                </svg>
+                            </a>
+                        </li>
+                    </ul>
+
+                    <a href="https://wa.me/905415096847?text=Merhaba%20Es%20Tar%C4%B1m%2C%20Mersin%20%C5%9Fehir%20i%C3%A7i%20sevkiyat%20ve%20g%C3%BCnl%C3%BCk%20liste%20i%C3%A7in%20sipari%C5%9F%20vermek%20istiyorum." target="_blank" rel="noopener" class="btn-hero-primary">
+                        WhatsApp'ta Sipariş Ver
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sss" class="pad-sec soft-bg">
+        <div class="wrap">
+            <div class="sec-head">
+                <span class="sec-kicker">Merak Edilenler</span>
+                <h2>Sıkça Sorulan Sorular</h2>
+            </div>
+
+            <div class="faq-wrap">
+                <div class="faq-box">
+                    <h3>Teslimat hangi bölgeye yapılıyor?</h3>
+                    <p>Teslimatlarımız <strong>Mersin şehir içi</strong> odaklı olarak planlı şekilde yapılmaktadır. Günlük sevkiyat güzergahımız için WhatsApp hattımızdan hızlıca teyit alabilirsiniz.</p>
+                </div>
+                <div class="faq-box">
+                    <h3>Fiyatlar neden sabit yazmıyor, günlük liste üzerinden ilerleniyor?</h3>
+                    <p>Mevsim sebze ve meyvelerinde piyasa koşulları ve ürün kalitesi günlük olarak değiştiği için en doğru ve rekabetçi fiyatı o günün güncel listesiyle WhatsApp üzerinden paylaşıyoruz.</p>
+                </div>
+                <div class="faq-box">
+                    <h3>Sipariş ve faturalandırma nasıl işliyor?</h3>
+                    <p>WhatsApp'tan gelen siparişiniz alınır, HKS künyeli taze ürünlerle hazırlanır, sevkiyat aracına yüklenir ve faturalandırılıp teslim edilir.</p>
+                </div>
+                <div class="faq-box">
+                    <h3>12 yıllık tecrübeniz ne sağlıyor?</h3>
+                    <p>Mevsim geçişlerinde doğru ürünü seçmek, zamanında sevkiyat planlamak ve her bütçeye uygun dengeli tedarik sunmak 12 yıllık saha birikimimizin temelidir.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <div class="footer-brand-row">
+                    <img src="logo.jpg" alt="Es Tarım Logo" onerror="this.style.display='none'">
+                    <div class="footer-brand-name">ES <span style="color: var(--amber-bright);">TARIM</span></div>
+                </div>
+                <p>12 yıllık tecrübe ile Mersin şehir içi toptan mevsim sebze ve meyve tedariki. HKS künyeli, faturalı ve planlı sevkiyat.</p>
+                <div class="footer-social-row">
+                    <a href="https://www.instagram.com/estarimm/" target="_blank" rel="noopener" class="footer-ig-btn" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div>
+                <h4>İletişim & Sipariş</h4>
+                <a href="https://wa.me/905415096847?text=Merhaba%20Es%20Tar%C4%B1m%2C%20sipari%C5%9F%20vermek%20istiyorum." target="_blank" rel="noopener">WhatsApp: +90 541 509 68 47</a>
+                <a href="tel:+905415096847">Telefon: 0541 509 68 47</a>
+            </div>
+
+            <div>
+                <h4>Hizmet & Kurumsal</h4>
+                <p>Bölge: Mersin Şehir İçi</p>
+                <p>Süreç: Sipariş → Hazırlık → Yükleme → Fatura</p>
+                <p>Uyum: HKS Künyeli & Faturalı Tedarik</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© Es Tarım · 12 Yıllık Tecrübe</span>
+            <span>Mersin Toptan Mevsim Sebze & Meyve</span>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/905415096847?text=Merhaba%20Es%20Tar%C4%B1m%2C%20g%C3%BCnl%C3%BCk%20liste%20i%C3%A7in%20yaz%C4%B1yorum%20ve%20sipari%C5%9F%20vermek%20istiyorum." target="_blank" rel="noopener" class="wa-float">
+        Sipariş Ver · WhatsApp
+    </a>
+
+</body>
+</html>
